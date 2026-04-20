@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bikes for Refugees landing page built with semantic HTML and reusable CSS."
+    />
+    <title>Bikes for Refugees Scotland</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo-link" href="#" aria-label="Bikes for Refugees Scotland home">
+        <img
+          class="site-logo"
+          src="assets/bikes-for-refugees_logo.jpg"
+          alt="Bikes for Refugees Scotland logo"
+        />
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#news">News &amp; Events</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary header-button" href="#donate">Donate Now</a>
+    </header>
+
+    <main>
+      <div class="page-grid">
+        <div class="content-column">
+          <section class="notice" aria-label="Donation progress">
+            <p>
+              You've helped us give <strong>72 bikes</strong> to refugees and asylum seekers so far.
+              <strong>Thank you!</strong>
+            </p>
+          </section>
+
+          <section class="hero" aria-labelledby="hero-title">
+            <img
+              class="hero-image"
+              src="assets/header-bike.jpg"
+              alt="Green bicycle beside a wooden wall"
+            />
+            <div class="hero-content">
+              <h1 id="hero-title">Bikes for Refugees</h1>
+              <p>Providing donated bikes and accessories to refugees and asylum seekers in Scotland.</p>
+              <div class="button-row">
+                <a class="btn btn-primary" href="#donate">Donate a bike today</a>
+                <a class="btn btn-secondary" href="#volunteer">Volunteer</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="learn-more" id="about" aria-labelledby="learn-title">
+            <h2 id="learn-title">Learn More</h2>
+            <div class="info-grid">
+              <article class="info-card">
+                <h3>Why do refugees need bikes?</h3>
+                <p>
+                  Many refugees are placed in housing in areas where there are few jobs. Bikes provide
+                  low-cost transport so that they can get to work, manage child care and do their shopping.
+                </p>
+                <a class="text-link" href="#">Learn more</a>
+              </article>
+
+              <article class="info-card">
+                <h3>How can I help?</h3>
+                <p>
+                  We need lots of bikes and bike accessories. If you have an old bike you don't use, bring
+                  it to one of our dropoff events. Or come attend one of our fundraisers.
+                </p>
+                <a class="text-link" href="#">Learn more</a>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside class="events-sidebar" id="news" aria-labelledby="events-title">
+          <h2 id="events-title">Upcoming Events</h2>
+
+          <article class="event-card featured-event">
+            <img
+              src="assets/spring-fundraisers_thumbnail.jpg"
+              alt="Spring fundraisers event graphic with blossom branches"
+            />
+            <div>
+              <h3>Join us for our Spring fundraiser</h3>
+              <p>Riders needed now to help raise awareness and funds for BfR and Medecins Sans Frontieres.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img
+              src="assets/bikes-for-refugees_logo.jpg"
+              alt="Bikes for Refugees logo for the Edinburgh bike dropoff event"
+            />
+            <div>
+              <h3>Bike dropoff event in Edinburgh on May 11</h3>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img
+              src="assets/edinburgh-damascus_thumbnail.png"
+              alt="Edinburgh Damascus road sign for the cycling challenge"
+            />
+            <div>
+              <h3>Help us cycle 4,797km</h3>
+              <p>We need you to help us cycle 4797km, the distance of Edinburgh to Damascus.</p>
+            </div>
+          </article>
+
+          <a class="facebook-link" href="#">All Facebook events</a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p>
+        Bikes for Refugees Scotland is a volunteer-led project to help people explore and make connections
+        with their local communities.
+      </p>
+    </footer>
+  </body>
+</html>
